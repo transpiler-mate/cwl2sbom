@@ -7,9 +7,13 @@
 
 Generate local CycloneDX SBOMs for the containers declared by a CWL workflow using Trivy. Bootstrapped from the [Transpiler-Mate plugin project template](https://github.com/transpiler-mate/transpiler-mate-plugin-project-template).
 
+> [!IMPORTANT]
+> Starting with version 0.2.0, Python 3.10 support has been removed because it has
+> reached end of life (EOL). Python 3.15 is now supported.
+
 ## Install
 
-Python 3.10+ and an installed [Trivy](https://trivy.dev/docs/latest/getting-started/installation/) executable are required. From this checkout:
+Python 3.11+ and an installed [Trivy](https://trivy.dev/docs/latest/getting-started/installation/) executable are required. From this checkout:
 
 ```sh
 pip install transpiler-mate-runtime .

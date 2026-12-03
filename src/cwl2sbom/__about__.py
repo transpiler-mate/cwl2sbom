@@ -14,4 +14,4 @@
 
 """Package metadata for CWL 2 SBOM."""
 
-__version__ = "0.1.1"
+__version__ = "0.2.0"
